@@ -1,2 +1,5 @@
 # Ai-Study-Shifu-zam
-the apk
+ `Zambia's Smartest
+Learning Platform
+AI Study Shifu — Your Intelligent Thinking Partner
+`
